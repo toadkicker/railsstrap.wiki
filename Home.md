@@ -1,0 +1,21 @@
+Welcome to the railsstrap gem! We provide the most complete package for managing, generating, and installing Bootstrap and FontAwesome for Rails 3.1 and higher.
+
+# Generators
+
+* [Layouts](https://github.com/toadkicker/railsstrap/wiki/Generating-Layouts-and-Views)
+* [Themed](https://github.com/toadkicker/railsstrap/wiki/Generating-Layouts-and-Views) scaffolding
+* [Installation](https://github.com/toadkicker/railsstrap/wiki/Installing-using-LESS) / Upgrading
+
+# Helpers
+
+* [Modals](https://github.com/toadkicker/railsstrap/wiki/Modal-Helper)
+* [Badges](https://github.com/toadkicker/railsstrap/wiki/Bages,-Labels,-and-Glyphicons)
+* [Glyphs](https://github.com/toadkicker/railsstrap/wiki/Bages,-Labels,-and-Glyphicons)
+* [Navbar](https://github.com/toadkicker/railsstrap/wiki/Navbar-Helper)
+* [Breadcrumbs](https://github.com/toadkicker/railsstrap/wiki/Breadcrumbs-Helper)
+
+
+# Customizing Bootstrap
+
+* [Using LESS](https://github.com/toadkicker/railsstrap/wiki/Customizing-Bootstrap-CSS-with-LESS)
+* Specifying JS [components](https://github.com/toadkicker/railsstrap/wiki/Configuring-specific-Bootstrap-JS-files)
