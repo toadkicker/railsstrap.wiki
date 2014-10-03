@@ -19,3 +19,4 @@ Welcome to the railsstrap gem! We provide the most complete package for managing
 
 * [Using LESS](https://github.com/toadkicker/railsstrap/wiki/Customizing-Bootstrap-CSS-with-LESS)
 * Specifying JS [components](https://github.com/toadkicker/railsstrap/wiki/Configuring-specific-Bootstrap-JS-files)
+* [Bootstrap Additions](https://github.com/toadkicker/railsstrap/wiki/Bootstrap-Additions)
