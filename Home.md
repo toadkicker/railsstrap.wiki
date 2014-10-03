@@ -13,7 +13,7 @@ Welcome to the railsstrap gem! We provide the most complete package for managing
 * [Glyphs](https://github.com/toadkicker/railsstrap/wiki/Bages,-Labels,-and-Glyphicons)
 * [Navbar](https://github.com/toadkicker/railsstrap/wiki/Navbar-Helper)
 * [Breadcrumbs](https://github.com/toadkicker/railsstrap/wiki/Breadcrumbs-Helper)
-* [Flash](httos://github.com/toadkicker/railsstrap/wiki/FlashBlock-Helper)
+* [Flash](https://github.com/toadkicker/railsstrap/wiki/FlashBlock-Helper)
 
 # Customizing Bootstrap
 
