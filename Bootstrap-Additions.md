@@ -1,4 +1,4 @@
-Starting in v3.2.1, railsstrap includes [bootstrap-additions](https://github.com/mgcrea/bootstrap-additions), with the appropriate Rails helpers to back them.
+Starting in v3.2.0.2, railsstrap includes [bootstrap-additions](https://github.com/mgcrea/bootstrap-additions), with the appropriate Rails helpers to back them.
 
 ### Alert
 
