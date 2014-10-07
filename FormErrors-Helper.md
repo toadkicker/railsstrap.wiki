@@ -1,8 +1,12 @@
 Railsstrap includes a form errors helper which is automatically wired up to rails validations. You get the helper included automatically when using the themed generator:
 
-```bundle exec rails g railsstrap:themed Model```
+```
+bundle exec rails g Model thing:type
+bundle exec rake db:migrate
+bundle exec rails g railsstrap:themed Model
+```
 
-where you would replace Model with the name of the resource you want to theme with bootstrap's classes.
+...where you would replace `Model` with the name of the resource you want to theme with bootstrap's classes. Please note that you must run migrations prior to theming or the theme generator will throw an exception for resource not found.
 
 
 ###Simple Form Integration
