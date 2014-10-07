@@ -15,6 +15,7 @@ Welcome to the railsstrap gem! We provide the most complete package for managing
 * [Breadcrumbs](https://github.com/toadkicker/railsstrap/wiki/Breadcrumbs-Helper)
 * [Flash](https://github.com/toadkicker/railsstrap/wiki/FlashBlock-Helper)
 * [Form Errors](https://github.com/toadkicker/railsstrap/wiki/FormErrors-Helper)
+
 # Customizing Bootstrap
 
 * [Using LESS](https://github.com/toadkicker/railsstrap/wiki/Customizing-Bootstrap-CSS-with-LESS)
