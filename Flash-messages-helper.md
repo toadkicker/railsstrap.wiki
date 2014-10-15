@@ -1,1 +1,1 @@
-sdgsgg# 
+The [layout generator](https://github.com/toadkicker/railsstrap/wiki/Generating-Layouts-and-Views) automatically uses the bootstrap_flash helper. As far as bootstrap's defaults for styling are concerned, the helper looks for success, info, warning, or danger as the standard types. You can of course use any symbol to define a flash message and it will output that type as `alert-#{type}`, where the type is the symbol name. The helper accepts an options object for setting a custom css class.
