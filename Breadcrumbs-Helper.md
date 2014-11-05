@@ -26,5 +26,5 @@ class ExamplesController < ApplicationController
   end
 end
 ```
-All symbolic names translated with I18n. See [I18n Internationalization Support](https://github.com/seyhunak/twitter-bootstrap-rails/wiki/I18n-Internationalization-Support)
+All symbolic names translated with I18n. See [I18n Internationalization Support](https://github.com/toadkicker/railsstrap/wiki/I18n-Internationalization-Support)
 section.
