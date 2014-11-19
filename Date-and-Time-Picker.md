@@ -101,3 +101,7 @@ In your application.css add:
 
 //= require animate/animate
 //= require animate/[ANIMATION_NAME](https://github.com/toadkicker/railsstrap/tree/develop/vendor/assets/stylesheets/animate)
+
+Then pass in the css class to the html helper:
+```
+date_picker class: 'animate flipInX'
