@@ -5,17 +5,17 @@ The date and time picker are based on https://github.com/Eonasdan/bootstrap-date
 Open bootstrap_and_overrides.[less,css] and add this:
 
 LESS:
-```@import "bootstrap-datepicker/less/datepicker3.less"```
+```@import "datepicker/datepicker.less"```
 
 CSS:
-```=require bootstrap-datepicker/less/datepicker3.css```
+```=require railsstrap.css```
 
 Open application.js and uncomment the appropriate lines. For English, you don't need to include the locale file as it is the default. [lang] is the common two-character language designator, such as es for Spanish.
 
 ```
-//= require bootstrap-datepicker/js/bootstrap-datepicker
+//= require datepicker/datepicker
 // Locales for Date and Time Picker
-//= require bootstrap-datepicker/js/locales/bootstrap-datepicker.[lang].js
+//= require moment/locale/[lang].js
 ```
 
 #Templating
