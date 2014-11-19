@@ -20,7 +20,7 @@ Open application.js and uncomment the appropriate lines. For English, you don't 
 
 #Templating
 
-The date picker comes with two helpers. One to handle the HTML and one to handle the Javascript. An id attribute should be set if you choose to use multiple configurations for the javascript datepicker() method.
+The date picker comes with two helpers. One to handle the HTML and one to handle the Javascript. An id attribute should be set if you choose to use multiple configurations for the javascript datetimepicker() method.
 
 HTML:
 ```
