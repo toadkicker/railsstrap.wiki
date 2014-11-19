@@ -92,3 +92,12 @@ The helper accepts any of the supported datepicker options:
 # daysOfWeekDisabled:[]          //for example use daysOfWeekDisabled: [0,6] to disable weekends
 ```
 Put this tag toward the bottom of your page for performance reasons.
+
+###Getting fancy with animations
+
+Any of the 75+ animations can be used to show the popover the date picker renders.
+
+In your application.css add:
+
+//= require animate/animate
+//= require animate/[ANIMATION_NAME](https://github.com/toadkicker/railsstrap/tree/develop/vendor/assets/stylesheets/animate)
