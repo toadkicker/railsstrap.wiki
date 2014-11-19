@@ -104,4 +104,4 @@ In your application.css add:
 
 Then pass in the css class to the html helper:
 ```
-date_picker class: 'animate flipInX'
+date_picker class: 'animated flipInX'
