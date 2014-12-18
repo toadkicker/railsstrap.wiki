@@ -1,0 +1,1 @@
+I tried to handle most of the install with the install generator. However, railsstrap does not (and should not) interfere with other gems. There is an easy way to undo the changes twitter-bootstrap-rails introduces. Run ```bundle exec rails d bootstrap:install``` to remove twitter-bootstrap-rails' generated files. Then proceed with the railsstrap installation.
