@@ -1,4 +1,4 @@
-For a complete and up-to-date list of available and up to date importable files, look [here](https://github.com/toadkicker/railsstrap/vendor/assets/bower_components/bootstrap/less).
+For a complete and up-to-date list of available and up to date importable files, look [here](https://github.com/toadkicker/railsstrap/tree/master/vendor/assets/bower_components/bootstrap/less).
 
 You have to require Bootstrap LESS (bootstrap_and_overrides.css.less) in your application.css
 
