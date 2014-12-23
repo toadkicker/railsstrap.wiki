@@ -18,4 +18,4 @@ or in bootstrap_overrides.less
 @import 'animate/[ANIMATION_NAME]';
 ```
 
-Then use the css classes as you need: ```'animated [ANIMATION_NAME]'```
+Then use the css classes as you need: ```'animated [ANIMATION_NAME]'```. The ```animated``` class is used for timing properties. You're free to use any other css class name so long as it includes the appropriate transition timing or other css rules needed for an animation to render as expected.
