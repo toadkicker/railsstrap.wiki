@@ -6,14 +6,16 @@ In your application.css file, you can require the files:
 
 ```
 //= require animate/animate
-//= require animate/[ANIMATION_NAME](https://github.com/toadkicker/railsstrap/tree/develop/vendor/assets/stylesheets/animate)
+//= require animate/[ANIMATION_NAME]
 ```
+
+where [ANIMATION_NAME](https://github.com/toadkicker/railsstrap/tree/develop/vendor/assets/stylesheets/animate) is one of the included animations, such as ```animate/bounce/bounce``` for a bounce animation.
 
 or in bootstrap_overrides.less
 
 ```
 @import 'animate/animate';
-@import 'animate/[ANIMATION_NAME](https://github.com/toadkicker/railsstrap/tree/develop/vendor/assets/stylesheets/animate)';
+@import 'animate/[ANIMATION_NAME]';
 ```
 
 Then use the css classes as you need: ```'animated [ANIMATION_NAME]'```
