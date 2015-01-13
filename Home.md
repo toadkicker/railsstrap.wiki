@@ -6,6 +6,7 @@ Welcome to the railsstrap gem! We provide the most complete package for managing
 * [Themed](https://github.com/toadkicker/railsstrap/wiki/Generating-Layouts-and-Views) scaffolding
 * [Installation](https://github.com/toadkicker/railsstrap/wiki/Installing-using-LESS) / Upgrading
 * [Migrating](https://github.com/toadkicker/railsstrap/wiki/Migrating) from twitter-bootstrap-rails?
+
 # Helpers
 
 * [Modals](https://github.com/toadkicker/railsstrap/wiki/Modal-Helper)
