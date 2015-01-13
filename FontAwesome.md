@@ -19,4 +19,9 @@ Rails.application.config.assets.precompile += %w( fontawesome/fonts/fontawesome-
 * Import FontAwesome CSS
 `@import 'fontawesome'`
 
-Alternatively, you can skip doing all of this! Just add `<link href="//maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet">` to your layout's `<head>` tag.
+Alternatively, you can skip doing all of this! Just add 
+```
+<link href="//maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet">
+``` 
+
+to your layout's `<head>` tag.
