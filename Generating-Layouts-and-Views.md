@@ -2,13 +2,17 @@ You can run following generators to get started with Bootstrap quickly. If your 
 
 Usage:
 
-```rails g railsstrap:layout [LAYOUT_NAME]```
+```
+rails g railsstrap:layout [LAYOUT_NAME]
+```
 
 Themed (generates Bootstrap compatible scaffold views.) - (Haml and Slim supported)
 
 Usage:
 
-    ```rails g railsstrap:themed [MODEL_NAME]```
+```
+rails g railsstrap:themed [MODEL_NAME]
+```
 
 Example:
 ```
