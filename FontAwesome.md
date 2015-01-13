@@ -16,8 +16,11 @@ Open config/initializers/assets.rb
 Rails.application.config.assets.precompile += %w( fontawesome/fonts/fontawesome-webfont.eot fontawesome/fonts/fontawesome-webfont.woff fontawesome/fonts/fontawesome-webfont.ttf fontawesome/fonts/fontawesome-webfont.svg )
 ```
 
-* Import FontAwesome CSS
-`@import 'fontawesome'`
+
+### Import FontAwesome CSS
+(all rails versions)
+
+```@import 'fontawesome'```
 
 Alternatively, you can skip doing all of this! Just add 
 ```
