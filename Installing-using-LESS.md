@@ -1,3 +1,12 @@
+Your `Gemfile` should have the following gems included:
+
+```
+gem 'less-rails'
+gem 'railsstrap'
+```
+
+Then run `bundle install` to install the gems you need.
+
 Run the command:
 
 ```bundle exec rails g railsstrap:install```
