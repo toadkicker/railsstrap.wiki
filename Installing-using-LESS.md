@@ -11,7 +11,7 @@ Run the command:
 
 ```bundle exec rails g railsstrap:install```
 
-LESS is the default stylesheet processor.
+LESS is the default stylesheet processor. You do not need SASS, and some gems may conflict if both are used.
 
 ###Opinions
 
