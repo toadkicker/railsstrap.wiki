@@ -10,7 +10,7 @@ Exotic placement options like top, top-left, top-right, bottom, bottom-left, bot
 
 ### Aside
 
-Extension of modal that allows for modal-like dialogs that slide in from the left, right, top, or bottom.
+Extension of modal that allows for modal-like dialogs that slide in from the left, right, top, or bottom. As of 3.3.2 an [Aside Helper](https://github.com/toadkicker/railsstrap/wiki/Aside-Helper) is included.
 
 ```
 <div class="aside fade">
