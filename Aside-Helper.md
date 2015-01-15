@@ -16,6 +16,8 @@ To add an aside to your page do the follow:
   :footer => { :content => content_tag(:button, 'Neat! Bye!', :class => 'btn btn-primary', :data => { :dismiss => 'modal', :target => '#aside' }) }
 ```
 
+**Notice** the data-toggle attribute is modal, but the target is the same as the aside_dialog id.
+
 This outputs the aside to the page:
 ```
 <div id="aside" class="railsstrap-aside aside left" data-backdrop="false">
