@@ -19,9 +19,9 @@ To add an aside to your page do the follow:
 **Notice** the data-toggle attribute is modal, but the target is the same as the aside_dialog id.
 
 
-Options:
+**Options**:
 
-`aside_dialog` takes a class attribute of `left` or `right`.
+`aside_dialog` takes a class attribute of `left` or `right`. You can also add your own css classes in combination with the provided animations for complete control over the component. Left and right are the supported options however.
 
 This outputs the aside to the page:
 ```
