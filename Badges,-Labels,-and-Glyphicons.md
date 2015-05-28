@@ -21,9 +21,3 @@ Glyph (with Glyphicons enabled in bootstrap_overrides):
 
 <%= glyph(:pencil, {:tag => :span}) %> <span class="icon-pencil"></span>
 ```
-Glyph (with Glyphicons enabled in bootstrap_overrides):
-```erb
-<%= glyph(:pencil) %> <i class="icon-pencil"></i>
-
-<%= glyph(:pencil, {:tag => :span}) %> <span class="icon-pencil"></span>
-```
