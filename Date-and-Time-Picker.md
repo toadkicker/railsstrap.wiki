@@ -34,6 +34,7 @@ Where options can be any of the following hash key/values (defaults shown below)
         id: 'date_picker',
         wrapper_tag: :div,
         show_input: true,
+        input_name: 'date_picker',
         input_tag: :input,
         input_class: 'form-control',
         input_type: 'text',
