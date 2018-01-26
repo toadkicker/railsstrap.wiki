@@ -1,5 +1,7 @@
 Starting in v3.2.0.2, railsstrap includes [bootstrap-additions](https://github.com/mgcrea/bootstrap-additions), with future releases containing the appropriate Rails helpers to back them.
 
+In v4.0+ Bootstrap additions have been updated to support Bootstrap 4.
+
 ### Alert
 
 Exotic placement options like top, top-left, top-right, bottom, bottom-left, bottom-right.
