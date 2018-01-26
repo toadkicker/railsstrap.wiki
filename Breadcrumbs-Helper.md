@@ -28,3 +28,8 @@ end
 ```
 All symbolic names translated with I18n. See [I18n Internationalization Support](https://github.com/toadkicker/railsstrap/wiki/I18n-Internationalization-Support)
 section.
+
+** Important ** 
+In Railsstrap 4.0+ the `render_breadcrumbs` method is simply `breadcrumbs`. 
+
+Padrino and Middleman are not supported because those frameworks provide [breadcrumbs](https://github.com/padrino/padrino-contrib/blob/master/lib/padrino-contrib/helpers/breadcrumbs.rb).
