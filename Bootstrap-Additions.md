@@ -45,7 +45,11 @@ Not quite alerts, but custom and helpful notes for folks reading the docs. Requi
 
 ### Datepicker & Timepicker
 
+V3:
 A real [datepicker element](https://github.com/toadkicker/railsstrap/tree/develop/vendor/assets/bower_components/eonasdan-bootstrap-datetimepicker). It is not included by default. Open your application.js & application.css asset manifest file and uncomment the block to include the UI libraries. Use html data attributes to configure the behavior of the date picker element, or you can customize it with Ruby using ```date_picker_javascript```. The [helper](https://github.com/toadkicker/railsstrap/blob/develop/app/helpers/railsstrap/date_picker_helper.rb) allows you to use ```date_picker``` in your templates to render the input with the appropriate options set.
+
+V4:
+Date picker is JS API compatible with previous version, with exception to 'language' being named 'locale'. It is based on [tempusdominus](https://tempusdominus.github.io/bootstrap-4/). The library is small enough that it is included by default now and requires only additional configuration for loading non-english locales in javascript.
 
 ### Modal
 
