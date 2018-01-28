@@ -22,3 +22,5 @@ Example:
 ```
 
 Notice the plural usage of the resource to generate railssstrap:themed. As always, you must run db:migrate after scaffolding or the gem will throw an exception and quit generation.
+
+Railsstrap version 4 integrates into Rails as the default scaffolding tool and this generator is deprecated as described.
