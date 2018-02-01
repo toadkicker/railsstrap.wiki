@@ -1,5 +1,7 @@
 Welcome to the railsstrap gem! We provide the most complete package for managing, generating, and installing Bootstrap and FontAwesome for Rails 3.1 and higher.
 
+A note on V4: This wiki is largely filled with v3 information. V4 is a completely redesigned API and all its documentation is [here](http://toadkicker.github.io/railsstrap/)
+
 # Generators
 
 * [Layouts](https://github.com/toadkicker/railsstrap/wiki/Generating-Layouts-and-Views)
